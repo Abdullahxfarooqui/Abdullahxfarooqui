@@ -50,19 +50,19 @@ VS Code | PyCharm | Postman | Streamlit | Glide / Picasso
 - Handles **search, media, productivity tasks**  
 - Adapts to user context for smarter responses  
 
-### 🛒 J7 Emporium – eCommerce Platform
+### 🏢 J7 Emporium – Real Estate Website
 ![J7 Emporium GIF](https://media.giphy.com/media/your-j7emporium.gif)  
-**Tech Stack:** React.js, Node.js, Firebase, Stripe API  
-- Full-featured eCommerce site with **product catalog, cart, checkout**  
-- Real-time database sync with Firebase  
-- Integrated **payment processing & admin dashboard**  
+**Tech Stack:** Next.js, React, TypeScript, TailwindCSS  
+- Fully **responsive, high-traffic real estate platform** with modern UI/UX  
+- Dynamic property displays and **enterprise-grade animations**  
+- Optimized for performance and **seamless user experience**  
 
-### 📊 Excel Marketing Automation
+### 📊 Excel Marketing – Real Estate Marketing Website
 ![Excel Marketing GIF](https://media.giphy.com/media/your-excel-marketing.gif)  
-**Tech Stack:** Python, Pandas, Excel APIs, Automation Scripts  
-- Automates **data analysis and marketing reports**  
-- Generates insights & dashboards directly from Excel data  
-- Saves hours of manual work for marketing teams  
+**Tech Stack:** Next.js, React, TypeScript, TailwindCSS  
+- Modern, **SEO-optimized marketing website** for real estate  
+- Clean navigation, structured sections, and **high-conversion layouts**  
+- Deployed on **Vercel** for top-tier performance and responsive design  
 
 ### 🚀 RAG Chatbots
 ![RAG Chatbot Demo](https://media.giphy.com/media/your-chatbot-demo.gif)  
