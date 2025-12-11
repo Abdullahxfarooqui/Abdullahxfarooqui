@@ -1,158 +1,103 @@
-<!-- Header Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=200&section=header&text=Hi%20I'm%20Abdullah%20Farooqui%20👋&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=40" alt="header"/>
-</p>
+# 👋 Hi, I’m Abdullah Farooqui
+
+![header-gif](https://media.giphy.com/media/your-header-animation.gif)  
+
+I’m a **Software Developer & AI Enthusiast** building **intelligent, scalable, and real-world applications**.  
+Currently exploring **RAG (Retrieval-Augmented Generation), AI-driven solutions, full-stack development, and automation systems**.  
+
+🌍 Based in Pakistan | Aspiring global remote engineer  
 
 ---
 
-# 👨‍💻 About Me  
+## 🔥 What I’m Working On
 
-Hi, I'm **Abdullah Farooqui**, a passionate **Software Developer** with a strong focus on building modern, intelligent, and scalable applications.  
-I’m especially excited about **RAG (Retrieval-Augmented Generation) applications**, AI-driven solutions, and full-stack development.  
-
-🚀 I love solving real-world problems with **tech + creativity** and constantly push myself to learn new tools and frameworks.  
-🌍 Based in Pakistan, working towards becoming a **global remote engineer**.  
-
----
-
-# 🔥 What I’m Working On  
-- 🧠 **RAG-based Applications** (integrating AI + knowledge bases to create smarter apps).  
-- 📱 Experimenting with **Android (Kotlin)** & **cross-platform apps**.  
-- ☁️ Deploying solutions with **AWS** and **Firebase** for scalability.  
+- 🧠 **RAG-based Applications** – LLMs + knowledge bases for smarter apps  
+- 🤖 **AI & Automation** – Personal assistants, smart bots, AI pipelines  
+- 📱 **Mobile & Web Development** – Android (Kotlin), React.js, cross-platform apps  
+- ☁️ **Cloud & Deployment** – AWS, Firebase for **scalable, reliable apps**  
+- 💼 **Enterprise & Startup Projects** – eCommerce, marketing platforms, productivity tools  
 
 ---
 
-# 🛠️ Skills & Technologies  
+## 🛠️ Skills & Technologies
 
-### 💻 Programming Languages  
-- **Kotlin** (Android development, Jetpack libraries)  
-- **Python** (AI/ML, data science, RAG apps)  
-- **JavaScript / React.js** (frontend development, UI components)  
-- **SQL** (relational databases, queries, schema design)  
+### 💻 Programming
+Kotlin | Python | JavaScript | SQL | NoSQL  
 
-### 📱 Mobile Development  
-- Android Studio, Kotlin, XML UI Design  
-- Firebase integration (Authentication, Realtime DB, Firestore, Storage, Cloud Messaging)  
+### 📱 Mobile Development
+Android Studio | Firebase | Kotlin | XML UI Design | Mapbox SDK  
 
-### 🌐 Web Development  
-- React.js (component-based UI, hooks, state management)  
-- Node.js & Express (REST APIs, backend logic)  
-- HTML5, CSS3, JavaScript (fundamentals of frontend design)  
+### 🌐 Web Development
+React.js | Node.js & Express | HTML5 | CSS3 | JavaScript  
 
-### 🧠 AI / Machine Learning  
-- Retrieval-Augmented Generation (RAG)  
-- LangChain & OpenAI APIs  
-- TensorFlow / Keras (deep learning, image classification)  
-- Scikit-learn, NumPy, Pandas (data processing, ML models)  
-- ChromaDB, Pinecone (vector databases for embeddings)  
+### 🧠 AI / Machine Learning
+RAG | LangChain | OpenAI API | TensorFlow/Keras | Scikit-learn | ChromaDB | Pinecone  
 
-### ☁️ Cloud & DevOps  
-- Firebase (Realtime DB, Hosting, Auth, Functions)  
-- AWS (EC2, S3, Lambda basics, cloud deployment)  
-- Git & GitHub (version control, collaboration, CI/CD basics)  
+### ☁️ Cloud & DevOps
+AWS (EC2, S3, Lambda) | Firebase | Git & GitHub | CI/CD Basics  
 
-### 🗄️ Databases  
-- **SQL** (MySQL, SQLite)  
-- **NoSQL** (Firebase Realtime Database, Firestore, MongoDB basics)  
-
-### ⚡ Tools & Platforms  
-- Android Studio | VS Code | PyCharm | Postman  
-- Streamlit (for AI-powered web apps)  
-- Mapbox SDK (maps & navigation)  
-- Picasso / Glide (image handling in Android apps)  
-
-### 🎯 Other Skills  
-- Strong problem-solving & debugging  
-- Software architecture & modular design  
-- API integration & authentication flows  
-- Research-driven development (AI + RAG)  
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,python,react,firebase,aws,sqlite,git,github" />
-</p>
+### ⚡ Tools
+VS Code | PyCharm | Postman | Streamlit | Glide / Picasso  
 
 ---
 
-# 📂 Featured Projects  
+## 📂 Featured Projects
 
-### 🚀 Retrieval-Augmented Generation (RAG) Applications  
-- **Description:** Designed intelligent apps that combine **LLMs with external knowledge bases** for accurate, context-rich answers.  
-- **Tech Stack:** Python, LangChain, Vector Databases (ChromaDB, Pinecone), OpenAI API.  
-- **Highlights:**  
-  - Built RAG-powered chatbots for real-time information retrieval.  
-  - Deployed scalable pipelines on AWS.  
-  - Optimized embeddings for faster query response times.  
+### 🤖 Jarvis – Personal AI Assistant
+![Jarvis Demo](https://media.giphy.com/media/your-jarvis-demo.gif)  
+**Tech Stack:** Python, LangChain, OpenAI API, Selenium  
+- Voice-controlled **personal assistant** for desktop automation  
+- Handles **search, media, productivity tasks**  
+- Adapts to user context for smarter responses  
 
----
+### 🛒 J7 Emporium – eCommerce Platform
+![J7 Emporium GIF](https://media.giphy.com/media/your-j7emporium.gif)  
+**Tech Stack:** React.js, Node.js, Firebase, Stripe API  
+- Full-featured eCommerce site with **product catalog, cart, checkout**  
+- Real-time database sync with Firebase  
+- Integrated **payment processing & admin dashboard**  
 
-### 📄 RAG-based PDF Research Assistant  
-- **Description:** A smart assistant that allows researchers to **upload PDFs and query them using natural language**.  
-- **Tech Stack:** Python, LangChain, OpenAI API, ChromaDB, Streamlit.  
-- **Highlights:**  
-  - Processes academic papers and extracts key insights.  
-  - Answers context-aware questions directly from PDFs.  
-  - Reduces manual searching through lengthy research documents.  
+### 📊 Excel Marketing Automation
+![Excel Marketing GIF](https://media.giphy.com/media/your-excel-marketing.gif)  
+**Tech Stack:** Python, Pandas, Excel APIs, Automation Scripts  
+- Automates **data analysis and marketing reports**  
+- Generates insights & dashboards directly from Excel data  
+- Saves hours of manual work for marketing teams  
 
----
+### 🚀 RAG Chatbots
+![RAG Chatbot Demo](https://media.giphy.com/media/your-chatbot-demo.gif)  
+- Real-time **knowledge retrieval with LLMs**  
+- Deployed on **AWS** with optimized embeddings for fast queries  
 
-### 🌿 BioScout – Species Identification System  
-- **Description:** An AI-powered app developed to **identify species in the Margalla Hills region** and suggest **related species nearby**.  
-- **Tech Stack:** Python, TensorFlow/Keras (Image Recognition), Firebase.  
-- **Highlights:**  
-  - Trained image classification model for species detection.  
-  - Provides ecological insights by showing **species close to the identified one**.  
-  - Built as a conservation tool to aid researchers and wildlife enthusiasts.  
+### 📄 RAG PDF Research Assistant
+![PDF Assistant GIF](https://media.giphy.com/media/your-pdf-assistant.gif)  
+- Queries PDFs in **natural language**, extracts key insights  
+- Reduces manual research time  
 
----
+### 🌿 BioScout – Species Identification
+![BioScout Demo](https://media.giphy.com/media/your-bioscout-demo.gif)  
+- Image recognition for species detection  
+- Ecological insights & nearby species recommendations  
 
-### ✈️ Travel Planner App (Final Year Project)  
-- **Description:** A smart travel companion app to help users **plan, organize, and manage trips** with extra features like house rental and recommendations.  
-- **Tech Stack:** Kotlin, Firebase Realtime Database, Android Studio.  
-- **Highlights:**  
-  - Trip creation, saving, and sharing.  
-  - Integration with Firebase for real-time data sync.  
-  - House rental feature with admin/user roles.  
-  - Recommendation engine for travel destinations.  
+### ✈️ Travel Planner App (FYP)
+- Smart trip planner with **house rental & recommendation features**  
+- Real-time Firebase syncing  
 
----
-
-### 🗺️ Navigation & Route Finder App  
-- **Description:** Real-time navigation app to **find routes and draw them on the map**.  
-- **Tech Stack:** Kotlin, Mapbox SDK, Android Studio.  
-- **Highlights:**  
-  - Fetch user’s current location in real-time.  
-  - Destination input via search bar.  
-  - Route calculation and polyline drawing on the map.  
-  - Future scope: Real-time traffic updates and voice navigation.  
+### 🗺️ Navigation & Route Finder App
+- Real-time location & route drawing  
+- Future: traffic updates & voice navigation  
 
 ---
 
+## 🌐 Connect with Me
 
-# 🌐 Connect with Me  
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/abdullah-farooqui-6294b2284/)  
-- 📧 **Email:** [abdullahxfarooquii@gmail.com](mailto:abdullahxfarooquii@gmail.com)  
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/abdullah-farooqui-6294b2284/">
-    <img src="https://img.shields.io/badge/LinkedIn-Abdullah%20Farooqui-blue?style=flat-square&logo=linkedin" />
-  </a>
-  <a href="mailto:abdullahxfarooquii@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=flat-square&logo=gmail" />
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdullah-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/abdullahfarooqui/)  
+[![Email](https://img.shields.io/badge/Email-abdullahxfarooquii@gmail.com-red?style=for-the-badge&logo=gmail)](mailto:abdullahxfarooquii@gmail.com)  
 
 ---
 
-# ✨ Fun Facts  
-- 💡 Always exploring new **AI/ML techniques** to integrate into real-world apps.  
-- 🌱 Strong believer in **lifelong learning**.  
-- 🎯 Goal: Build projects that **impact millions of lives**.  
-- 🎮 Love gaming, tech talks, and exploring **startup ideas**.  
+## ✨ Fun Facts
 
----
-
-<!-- Footer Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072ff,100:00c6ff&height=120&section=footer"/>
-</p>
+- Always exploring **AI/ML and automation techniques**  
+- Lifelong learner aiming to **impact millions of lives**  
+- Passionate about gaming, tech talks, and **startup ideas**  
