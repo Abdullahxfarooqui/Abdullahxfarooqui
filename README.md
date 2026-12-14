@@ -22,17 +22,17 @@ I am the technical owner of the group's internal AI platforms. The source is pri
 
 ## Selected public work
 
-**[docsense](https://github.com/Abdullahxfarooqui/docsense): document intelligence engine**
-Query-intent routing across execution modes: cited narrative analysis, and a strict numeric-extraction mode that emits tables or JSON only, enforces units and returns nulls rather than fabricated values. A dual-model pipeline separates retrieval analysis from answer generation. Tabular sources take a deterministic path that bypasses embeddings to preserve exact cell values. Also includes proximity-based entity extraction, TF-IDF retrieval with keyword boosting, and a ChromaDB index layer with automatic recovery and rebuild.
-`Python` `ChromaDB` `scikit-learn` `Streamlit`
+**[Rag-Data-Analyst](https://github.com/Abdullahxfarooqui/Rag-Data-Analyst): analytics assistant for tabular data**
+Built on a deterministic-first rule: pandas computes every statistic, trend and anomaly, and the model only interprets. A smart router bypasses vector search for pure aggregations; semantic queries go through hybrid dense and BM25 retrieval with rank fusion and optional cross-encoder reranking. Around that sit tiered caching, an async task queue with circuit breaking, progressive result delivery, and an observability layer for logs, metrics, traces and token usage.
+`Python` `pandas` `FAISS` `BM25` `Streamlit`
 
-**[AI-Assistant](https://github.com/Abdullahxfarooqui/AI-Assistant): query classification and routing layer**
-A scored classifier with confidence estimation sits in front of the RAG pipeline and decides between retrieval-grounded execution and direct LLM inference, defaulting to the grounded path under ambiguity, so general questions avoid the retrieval cost and uncertain ones stay grounded.
-`Python` `RAG`
+**[docsense](https://github.com/Abdullahxfarooqui/docsense): document question answering**
+A two-stage, dual-model pipeline: one model analyses the query against the retrieved passages and a second generates the answer, over TF-IDF retrieval with keyword boosting and a persistent store. The repository also keeps the first-generation ChromaDB pipeline, including a strict numeric-extraction mode that returns tables or JSON only, enforces units and reports missing values as null.
+`Python` `scikit-learn` `ChromaDB` `Streamlit`
 
-**[Rag-Data-Analyst](https://github.com/Abdullahxfarooqui/Rag-Data-Analyst): retrieval-grounded analytics**
-Analytical question answering over user-supplied datasets, with responses constrained to retrieved evidence to suppress hallucinated figures.
-`Python` `RAG`
+**[AI-Assistant](https://github.com/Abdullahxfarooqui/AI-Assistant): first-generation analytics engine**
+The single-package predecessor of Rag-Data-Analyst. Streaming table extraction from large PDF, Excel and CSV files, statistics computed in pandas, FAISS retrieval over structured chunks, a four-mode intent router, and validation of generated answers against the retrieved context.
+`Python` `pandas` `FAISS` `Streamlit`
 
 **[Bioscout](https://github.com/Abdullahxfarooqui/Bioscout): species identification pipeline**
 Hackathon build for citizen-science observations: image classification through a Hugging Face iNaturalist model with generative enrichment of species detail, served from a Next.js application with authenticated submissions.
