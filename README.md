@@ -1,31 +1,48 @@
 # Abdullah Farooqui
 
-**AI Engineer at Shifa International Hospitals, Islamabad.** I architect and operate production AI platforms for hospital operations: agent orchestration, retrieval, and the reliability engineering that makes LLM systems dependable.
+**AI Engineer · Shifa International Hospitals · Islamabad**
 
-## Current work: Shifa International Hospitals
+I design, build and operate production LLM systems in an always-on hospital environment. My work is the engineering around the model: agent orchestration, retrieval architecture, deterministic output contracts, and the observability required to run AI where a wrong answer carries operational consequences.
 
-Technical owner of the group's internal AI platforms. The repositories are private, so this describes the engineering rather than the implementation.
+## Platforms I own at Shifa International Hospitals
 
-- **Operations intelligence platform:** agentic analytics over multi-site operational data, giving leadership KPIs and natural-language answers.
-- **Enterprise assistant:** an internal GPT assistant for hospital staff.
-- **Clinical learning and marketing automation:** contributing engineer on the learning management system and marketing agents.
-- **Engineering focus:** orchestration design, retrieval quality, deterministic structured outputs, failure visibility, and latency and cost control in production.
+I am the technical owner of the group's internal AI platforms. The source is private, so what follows is the engineering scope rather than the implementation.
 
-## What I work on
+**Operations intelligence platform.** A multi-site decision-support system that consolidates fragmented operational data into a consistent KPI layer and exposes it to leadership through an agentic natural-language interface. Scope spans stateful agent orchestration, the service and data layers, structured output contracts, and end-to-end observability.
 
-- **Agent systems:** orchestration graphs, tool use and state management for multi-step LLM workflows.
-- **Retrieval:** chunking strategy, embedding and reranking pipelines for document and data intelligence.
-- **Reliability:** structured outputs, explicit fallbacks, logging and monitoring, so a wrong answer can be traced to its cause.
+**Enterprise assistant.** An internal GPT assistant serving hospital staff, run as a platform service with the same orchestration, logging and deployment discipline as the operations system.
 
-## Selected public projects
+**Clinical learning and marketing automation.** Contributing engineer on the learning management system and the marketing agent pipelines.
 
-| Project | What it is | Stack |
-|---|---|---|
-| [docsense](https://github.com/Abdullahxfarooqui/docsense) | RAG document assistant with hybrid chunking, vector search and cited answers over PDFs and tabular files | Python, ChromaDB, Streamlit |
-| [Rag-Data-Analyst](https://github.com/Abdullahxfarooqui/Rag-Data-Analyst) | Analytics assistant that answers questions strictly from the uploaded dataset | Python, RAG |
-| [AI-Assistant](https://github.com/Abdullahxfarooqui/AI-Assistant) | RAG assistant with a query router that separates general LLM questions from dataset-grounded queries | Python |
-| [Bioscout](https://github.com/Abdullahxfarooqui/Bioscout) | Hackathon project: species identification from images for citizen scientists | Next.js, TypeScript, Hugging Face |
-| [travelplannerapp](https://github.com/Abdullahxfarooqui/travelplannerapp) | Final-year project: Android trip planner with itineraries and bookings | Kotlin, Firebase |
+## Engineering principles
+
+- **Orchestration as an explicit state machine.** Every agent step is a node with defined inputs, outputs and failure paths, so behaviour is inspectable rather than emergent.
+- **Deterministic contracts at the model boundary.** Structured, validated outputs replace free-form text wherever a downstream system or a decision depends on the result.
+- **Observability as a first-class requirement.** Logging and monitoring on every service, so an incorrect answer can be traced to data, retrieval or orchestration instead of being blamed on the model.
+- **Budgeted inference.** Latency and cost are design constraints with explicit fallbacks, not metrics reviewed after launch.
+- **Root-cause remediation.** A patch that hides a failure mode is debt; the fix belongs where the failure originates.
+
+## Selected public work
+
+**[docsense](https://github.com/Abdullahxfarooqui/docsense): document intelligence engine**
+Query-intent routing across execution modes: cited narrative analysis, and a strict numeric-extraction mode that emits tables or JSON only, enforces units and returns nulls rather than fabricated values. A dual-model pipeline separates retrieval analysis from answer generation. Tabular sources take a deterministic path that bypasses embeddings to preserve exact cell values. Also includes proximity-based entity extraction, TF-IDF retrieval with keyword boosting, and a ChromaDB index layer with automatic recovery and rebuild.
+`Python` `ChromaDB` `scikit-learn` `Streamlit`
+
+**[AI-Assistant](https://github.com/Abdullahxfarooqui/AI-Assistant): query classification and routing layer**
+A scored classifier with confidence estimation sits in front of the RAG pipeline and decides between retrieval-grounded execution and direct LLM inference, defaulting to the grounded path under ambiguity, so general questions avoid the retrieval cost and uncertain ones stay grounded.
+`Python` `RAG`
+
+**[Rag-Data-Analyst](https://github.com/Abdullahxfarooqui/Rag-Data-Analyst): retrieval-grounded analytics**
+Analytical question answering over user-supplied datasets, with responses constrained to retrieved evidence to suppress hallucinated figures.
+`Python` `RAG`
+
+**[Bioscout](https://github.com/Abdullahxfarooqui/Bioscout): species identification pipeline**
+Hackathon build for citizen-science observations: image classification through a Hugging Face iNaturalist model with generative enrichment of species detail, served from a Next.js application with authenticated submissions.
+`Next.js` `TypeScript` `Hugging Face` `Firebase`
+
+**[travelplannerapp](https://github.com/Abdullahxfarooqui/travelplannerapp): Android trip-planning platform**
+Final-year project in Kotlin with role-separated admin, organiser and customer flows, preference-driven itinerary generation, map-based route planning, and offline-first persistence with Firebase synchronisation.
+`Kotlin` `Android SDK` `Firebase`
 
 ## Stack
 
