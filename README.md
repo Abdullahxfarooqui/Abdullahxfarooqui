@@ -19,8 +19,6 @@ I am the technical owner of the group's internal AI platforms. The source is pri
 - **Orchestration as an explicit state machine.** Every agent step is a node with defined inputs, outputs and failure paths, so behaviour is inspectable rather than emergent.
 - **Deterministic contracts at the model boundary.** Structured, validated outputs replace free-form text wherever a downstream system or a decision depends on the result.
 - **Observability as a first-class requirement.** Logging and monitoring on every service, so an incorrect answer can be traced to data, retrieval or orchestration instead of being blamed on the model.
-- **Budgeted inference.** Latency and cost are design constraints with explicit fallbacks, not metrics reviewed after launch.
-- **Root-cause remediation.** A patch that hides a failure mode is debt; the fix belongs where the failure originates.
 
 ## Selected public work
 
