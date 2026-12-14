@@ -8,7 +8,7 @@ I design, build and operate production LLM systems in an always-on hospital envi
 
 I am the technical owner of the group's internal AI platforms. The source is private, so what follows is the engineering scope rather than the implementation.
 
-**Operations intelligence platform.** A multi-site decision-support system that consolidates fragmented operational data into a consistent KPI layer and exposes it to leadership through an agentic natural-language interface. Scope spans stateful agent orchestration, the service and data layers, structured output contracts, and end-to-end observability.
+**Operations intelligence platform.** A decision-support system for a four-site hospital group, built data-first. Operational metrics from the hospital's reporting systems land in a single governed data layer that reconciles against source daily, records late corrections instead of silently overwriting them, and flags its own gaps. On that foundation run automated anomaly detection, daily departmental reports and an agentic natural-language interface, so leaders get grounded answers on the measures they own in minutes rather than waiting for a report. Operations used its outpatient waiting-time analytics to bring waits down.
 
 **Enterprise assistant.** An internal GPT assistant serving hospital staff, run as a platform service with the same orchestration, logging and deployment discipline as the operations system.
 
